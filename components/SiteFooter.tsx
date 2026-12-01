@@ -18,9 +18,6 @@ export default function SiteFooter({ t }: { t: Pick<Dictionary, "nav" | "footer"
         <Link href="/team">{t.nav.team}</Link>
         <Link href="/newsletter">{t.nav.newsletter}</Link>
         <Link href="/contact">{t.nav.contact}</Link>
-        <Link href="/terms">{t.footer.terms}</Link>
-        <Link href="/privacy">{t.footer.privacy}</Link>
-        <Link href="/disclaimer">{t.footer.disclaimer}</Link>
         <a href={PLATFORM_URL}>{t.footer.platform}</a>
       </nav>
       <SocialLinks label={(network) => t.footer.social.replace("{network}", network)} />
