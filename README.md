@@ -145,7 +145,7 @@ wired to a backend. Swap the words; the layout will hold.
 
 ## Weekly newsletter
 
-`/newsletter` shows the latest issue and lists every issue by week, latest on top. Each issue is one file in `content/newsletter/`, named for the Monday of its week.
+`/newsletter` shows the latest issue. Past issues stay online at `/newsletter/<week>` but are not listed. Each issue is one file in `content/newsletter/`, named for the Monday of its week.
 
 To add the week's issue:
 

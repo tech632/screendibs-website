@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import NewsletterArchive from "@/components/NewsletterArchive";
 import NewsletterIssue from "@/components/NewsletterIssue";
 import { getDictionary, localeTag } from "@/lib/i18n";
-import { getAllIssues, getIssue, getIssues, weekLabel } from "@/lib/newsletter";
+import { getAllIssues, getIssue, weekLabel } from "@/lib/newsletter";
 
 export const dynamicParams = false;
 
@@ -57,8 +56,6 @@ export default async function NewsletterIssuePage({
       </section>
 
       <NewsletterIssue issue={issue} />
-
-      <NewsletterArchive issues={getIssues()} current={issue.week} locale={locale} t={n} />
     </main>
   );
 }

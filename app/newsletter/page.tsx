@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import NewsletterArchive from "@/components/NewsletterArchive";
 import NewsletterIssue from "@/components/NewsletterIssue";
 import { getDictionary, localeTag } from "@/lib/i18n";
 import { getIssues, weekLabel } from "@/lib/newsletter";
@@ -9,12 +8,11 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title: t.meta.newsletterTitle, description: t.meta.newsletterDescription };
 }
 
-/* The latest issue in full, then every issue by week, latest on top. */
+/* The latest issue in full. Past issues stay online at /newsletter/<week>, unlisted. */
 export default async function NewsletterPage() {
   const { locale, t } = await getDictionary();
   const n = t.newsletter;
-  const issues = getIssues();
-  const latest = issues[0];
+  const latest = getIssues()[0];
 
   return (
     <main className="page nl-page">
@@ -31,10 +29,6 @@ export default async function NewsletterPage() {
       </section>
 
       {latest ? <NewsletterIssue issue={latest} /> : <p className="nl-empty">{n.empty}</p>}
-
-      {issues.length ? (
-        <NewsletterArchive issues={issues} current={latest?.week} locale={locale} t={n} />
-      ) : null}
     </main>
   );
 }
