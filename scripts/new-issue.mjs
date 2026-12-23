@@ -85,7 +85,7 @@ function toMarkdown(lines) {
       continue;
     }
     inList = false;
-    const tip = line.match(/^(Sd\*\s*Pro Tip):\s*(.+)$/i);
+    const tip = line.match(/^((?:Sd\*\s*)?Pro Tip):\s*(.+)$/i);
     body.push("", tip ? `**${tip[1]}:** ${tip[2]}` : line);
   }
 

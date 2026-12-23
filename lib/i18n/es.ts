@@ -333,8 +333,8 @@ const es: Omit<Dictionary, "lang"> = {
     title: "Boletín",
     lede: "Análisis del sector e historias cada semana sobre libros, derechos y adaptaciones audiovisuales. Un número nuevo cada viernes.",
     weekOf: "Semana del",
-    latest: "Más reciente",
-    archiveTitle: "Todos los números",
+    latest: "Último número",
+    archiveTitle: "Números anteriores",
     empty: "El primer número está en camino.",
     englishOnly: "Por ahora el boletín solo se publica en inglés."
   },

@@ -333,8 +333,8 @@ const ja: Omit<Dictionary, "lang"> = {
     title: "ニュースレター",
     lede: "書籍、権利、映像化をめぐる業界の知見とストーリーを毎週お届け。毎週金曜日に新しい号を配信。",
     weekOf: "週：",
-    latest: "最新",
-    archiveTitle: "すべての号",
+    latest: "最新号",
+    archiveTitle: "バックナンバー",
     empty: "創刊号は準備中です。",
     englishOnly: "ニュースレターは現在英語のみで発行しています。"
   },

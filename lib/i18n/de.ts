@@ -333,8 +333,8 @@ const de: Omit<Dictionary, "lang"> = {
     title: "Newsletter",
     lede: "Brancheneinblicke und Geschichten jede Woche über Bücher, Rechte und Verfilmungen. Jeden Freitag eine neue Ausgabe.",
     weekOf: "Woche vom",
-    latest: "Neueste",
-    archiveTitle: "Alle Ausgaben",
+    latest: "Neueste Ausgabe",
+    archiveTitle: "Frühere Ausgaben",
     empty: "Die erste Ausgabe ist unterwegs.",
     englishOnly: "Der Newsletter erscheint vorerst nur auf Englisch."
   },

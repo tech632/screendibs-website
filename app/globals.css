@@ -1959,8 +1959,8 @@ main {
 /* ------------------------------------------------------------ newsletter --- */
 
 /* The weekly issue: a short masthead, then the week's posts as alternating
-   bands (title and pull quote beside a narrow column of copy), then the
-   archive of every issue, latest on top. */
+   bands (title and pull quote beside a narrow column of copy). Older
+   issues have a page of their own, listed by week, newest on top. */
 
 .nl-top {
   padding: 0 var(--gutter) var(--band-pad);
@@ -2084,20 +2084,36 @@ main {
 }
 
 .nl-archive {
-  padding: var(--band-pad) var(--gutter);
+  padding: 0 var(--gutter) var(--band-pad);
 }
 
-/* The band before it may itself be the tinted one; a rule keeps them apart. */
-.nl-archive {
+/* The links under an issue: the latest one and the past issues page. */
+.nl-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px clamp(28px, 4vw, 56px);
+  padding: clamp(32px, 4vw, 56px) var(--gutter);
   border-top: 1px solid var(--rule);
+  font-size: var(--fs-item);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
 }
 
-.nl-archive h2 {
-  margin: 0 0 clamp(28px, 3.4vw, 48px);
-  font-size: var(--fs-h3);
-  font-weight: 400;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+.nl-past-link {
+  margin: clamp(16px, 1.8vw, 24px) 0 0;
+  font-size: var(--fs-body);
+}
+
+.nl-past-link a,
+.nl-more a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+.nl-past-link a:hover,
+.nl-more a:hover {
+  color: var(--coral-deep);
 }
 
 .nl-archive-list {
@@ -2125,16 +2141,8 @@ main {
   transition: color 0.25s ease;
 }
 
-.nl-archive-list a:hover .nl-archive-week,
-.nl-archive-list a[aria-current="page"] .nl-archive-week {
+.nl-archive-list a:hover .nl-archive-week {
   color: var(--coral-deep);
-}
-
-.nl-archive-latest {
-  margin-inline-start: 0.8em;
-  font-size: 14px;
-  letter-spacing: 0;
-  color: var(--ink-soft);
 }
 
 .nl-archive-titles {

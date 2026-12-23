@@ -335,7 +335,7 @@ const fr: Dictionary = {
     lede: "Chaque semaine, des analyses et des histoires du secteur sur les livres, les droits et les adaptations à l’écran. Un nouveau numéro chaque vendredi.",
     weekOf: "Semaine du",
     latest: "Dernier numéro",
-    archiveTitle: "Tous les numéros",
+    archiveTitle: "Numéros précédents",
     empty: "Le premier numéro arrive bientôt.",
     englishOnly: "L’infolettre est pour l’instant publiée en anglais uniquement.",
   },

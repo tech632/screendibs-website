@@ -333,8 +333,8 @@ const ko: Omit<Dictionary, "lang"> = {
     title: "뉴스레터",
     lede: "매주 책, 판권, 영상화에 관한 업계 인사이트와 이야기를 전합니다. 매주 금요일 새 호 발행.",
     weekOf: "주간:",
-    latest: "최신",
-    archiveTitle: "전체 호",
+    latest: "최신 호",
+    archiveTitle: "지난 호",
     empty: "첫 호를 준비하고 있습니다.",
     englishOnly: "뉴스레터는 현재 영어로만 발행됩니다."
   },

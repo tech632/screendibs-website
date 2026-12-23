@@ -333,8 +333,8 @@ const zh: Omit<Dictionary, "lang"> = {
     title: "通讯",
     lede: "每周带来关于图书、版权和影视改编的行业洞察与故事。每周五发布新一期。",
     weekOf: "周：",
-    latest: "最新",
-    archiveTitle: "全部期刊",
+    latest: "最新一期",
+    archiveTitle: "往期通讯",
     empty: "第一期即将推出。",
     englishOnly: "通讯目前仅以英文发布。"
   },

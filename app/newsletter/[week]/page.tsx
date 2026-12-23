@@ -56,6 +56,11 @@ export default async function NewsletterIssuePage({
       </section>
 
       <NewsletterIssue issue={issue} />
+
+      <nav className="nl-more">
+        <Link href="/newsletter">{n.latest}</Link>
+        <Link href="/newsletter/past-issues">{n.archiveTitle}</Link>
+      </nav>
     </main>
   );
 }
